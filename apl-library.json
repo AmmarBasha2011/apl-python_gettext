@@ -1,0 +1,20 @@
+{
+  "name": "python_gettext",
+  "package": "python-gettext",
+  "version": "1.0.0",
+  "title": "مكتبة python_gettext — مكتبة pythongettext للغة APL للغة APL",
+  "description": "مكتبة pythongettext للغة APL. كلمات عربية للغة APL تلف حزمة pythongettext.",
+  "entry": "python_gettext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-gettext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_gettext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_gettext"
+}
